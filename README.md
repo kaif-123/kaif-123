@@ -22,7 +22,7 @@
 
 ## About Me
 
-- 🎓 3rd-year CSE student at **LPU** with a **Data Science minor**
+- 🎓 4th-year CSE student at **LPU** with a **Data Science minor**
 - 🔭 Currently building **LocalFix** — a location-based home services marketplace
 - 💡 Passionate about full-stack development, AI/ML, and building real-world products
 - 🏆 **250+ LeetCode problems** solved · **3-star HackerRank** in Java
